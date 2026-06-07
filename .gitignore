@@ -1,0 +1,22 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.pytest_tmp/
+.benchmarks/
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Generated outputs
+outputs/
+
+# OS
+.DS_Store
+Thumbs.db
